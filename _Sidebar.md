@@ -10,3 +10,6 @@
 
 **GIT**
 * [[1. Instaliavimas|Git-01-instaliavimas]]
+* [[2. Konfigūravimas|Git-02-konfigūravimas]]
+* [[3. Projekto repositorijos paruošimas|Git-03-repositorija]]
+* [[4. Darbas su projekto failais|Git-04-failai]]

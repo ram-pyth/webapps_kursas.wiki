@@ -19,11 +19,11 @@ Git leidžia:
 
 ## **2. Git diegimas Windows aplinkoje**
 
-[Install 1](https://images.openai.com/static-rsc-4/5cblBA2HM8wZe6-h5cuaRN4mticuymNgVPW3Ij9QztYGhwtgAK5mfJL6KMxo4F1SW-RzuoWAh8WdN94-iFL8ZdzPgN2-9aF0gri8N1cYVnPGO-d11mBJrXziCanPuZF67xDRG2Sr158c7QIMHT9JZfqnsGc__FK6cChLw8mJ3co?purpose=inline)
+![Install 1](https://images.openai.com/static-rsc-4/5cblBA2HM8wZe6-h5cuaRN4mticuymNgVPW3Ij9QztYGhwtgAK5mfJL6KMxo4F1SW-RzuoWAh8WdN94-iFL8ZdzPgN2-9aF0gri8N1cYVnPGO-d11mBJrXziCanPuZF67xDRG2Sr158c7QIMHT9JZfqnsGc__FK6cChLw8mJ3co?purpose=inline)
 
-[Install 2](https://images.openai.com/static-rsc-4/RslSvsRK0btzRzud7EmEHIclW0FA8o0rQAXGmw02I7P9-aCIeztxhSWx45w0Z4II9Scqhq3ZjR2xYRsWIXDEaCTgKHbvs6qIQcHn4gTfTjTa9aPP6ML51QSHl4-CmUG9A3GliQwqsFKbRv3vkD5w9Rc9TG9w_mgYjKyaF-cGlQE?purpose=inline)
+![Install 2](https://images.openai.com/static-rsc-4/RslSvsRK0btzRzud7EmEHIclW0FA8o0rQAXGmw02I7P9-aCIeztxhSWx45w0Z4II9Scqhq3ZjR2xYRsWIXDEaCTgKHbvs6qIQcHn4gTfTjTa9aPP6ML51QSHl4-CmUG9A3GliQwqsFKbRv3vkD5w9Rc9TG9w_mgYjKyaF-cGlQE?purpose=inline)
 
-[Install3](https://images.openai.com/static-rsc-4/yigOTHhXRdFiF7DIlVE-iwRcEkA5ikW3eF1JRkyPrddb2S_Ev9PhLfDxZDDJVbjQf5p3X8xAKkdnAc5xjbWBVGbpFkvi85Ga9MbhtMErsxy7H_y1W0kiwykeGJD3uzmQ4v0OsIKuI8BZIspKHsaVGl8CfxG9a9khYnB_fBjmPfg?purpose=inline)
+![Install 3](https://images.openai.com/static-rsc-4/yigOTHhXRdFiF7DIlVE-iwRcEkA5ikW3eF1JRkyPrddb2S_Ev9PhLfDxZDDJVbjQf5p3X8xAKkdnAc5xjbWBVGbpFkvi85Ga9MbhtMErsxy7H_y1W0kiwykeGJD3uzmQ4v0OsIKuI8BZIspKHsaVGl8CfxG9a9khYnB_fBjmPfg?purpose=inline)
 
 ### **2.1. Programos atsisiuntimas**
 
