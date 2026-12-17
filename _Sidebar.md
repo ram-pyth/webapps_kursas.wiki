@@ -6,7 +6,7 @@
 
 **Django**
 * [[1. Įžanga, projektas, aplikacija|Django-01-įžanga]]
-* [[2. ]]
+* [[2. Duomenų bazės modeliavimas|Django-02-db-modeliai]]
 
 **GIT**
 * [[1. Instaliavimas|Git-01-instaliavimas]]
